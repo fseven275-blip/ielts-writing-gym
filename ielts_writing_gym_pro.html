@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Writing Gym Pro</title>
+<style>
+body {
+    background:#0f172a;
+    color:white;
+    font-family:Arial, sans-serif;
+    margin:0;
+    padding:20px;
+}
+.container {
+    max-width:800px;
+    margin:auto;
+}
+.card {
+    background:#1e293b;
+    padding:24px;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+.title {
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#fbbf24;
+}
+.topic {
+    font-size:22px;
+    line-height:1.5;
+}
+button {
+    background:#f59e0b;
+    color:white;
+    border:none;
+    padding:14px 20px;
+    border-radius:999px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:12px;
+}
+textarea {
+    width:100%;
+    min-height:150px;
+    border-radius:14px;
+    padding:14px;
+    margin-top:15px;
+    background:#111827;
+    color:white;
+    border:1px solid #334155;
+}
+.feedback {
+    background:#111827;
+    padding:18px;
+    border-radius:14px;
+    margin-top:20px;
+    white-space:pre-line;
+}
+.band {
+    font-size:40px;
+    color:#fbbf24;
+    font-weight:bold;
+}
+.tag {
+    display:inline-block;
+    padding:8px 14px;
+    background:#312e81;
+    margin:6px;
+    border-radius:999px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="card">
+<div class="title">🎯 IELTS Writing Gym Pro</div>
+<div>🔥 Daily Writing Training System</div>
+</div>
+
+<div class="card">
+<div style="margin-bottom:10px;color:#94a3b8;">Today's IELTS Topic</div>
+<div class="topic" id="topic"></div>
+<button onclick="nextTopic()">🔄 Next IELTS Question</button>
+</div>
+
+<div class="card">
+<h2>📚 Band 8+ Vocabulary</h2>
+<div id="vocab"></div>
+</div>
+
+<div class="card">
+<h2>✍️ Write Your Sentence</h2>
+<textarea id="essay" placeholder="Write one strong IELTS sentence here..."></textarea>
+<button onclick="analyzeEssay()">🚀 Analyze My Writing</button>
+
+<div class="feedback" id="feedback" style="display:none;"></div>
+</div>
+
+<div class="card">
+<h2>📊 Progress Tracker</h2>
+<div id="streak"></div>
+<div id="history"></div>
+</div>
+</div>
+
+<script>
+const topics = ["Some people think children should begin learning a foreign language at primary school rather than secondary school. Discuss both views and give your opinion.", "Many people believe that social media has had a negative impact on individuals and society. To what extent do you agree or disagree?", "Some people think university education should be free for everyone. To what extent do you agree or disagree?", "In many countries, the number of people working from home has increased. Do the advantages outweigh the disadvantages?", "Some believe international tourism creates tension between countries rather than understanding. Discuss both views.", "Climate change is now the biggest threat facing humanity. To what extent do you agree or disagree?", "Advertising encourages consumers to buy unnecessary things. To what extent do you agree or disagree?", "Some people think unpaid community service should be compulsory for high school students. Do you agree or disagree?", "Governments should spend more money on public transportation rather than building new roads. Discuss both views.", "Online learning is replacing traditional classroom education. Is this a positive or negative development?", "Some people think that the best way to solve traffic congestion is by increasing fuel prices. Do you agree or disagree?", "Many people believe that modern technology is increasing social isolation. Discuss both views.", "Some people think children should not use smartphones until they are teenagers. To what extent do you agree or disagree?", "The gap between rich and poor is widening. What problems does this cause and what solutions can you suggest?", "In many countries, young people are leaving rural areas to live in cities. Why is this happening? Is it a positive development?", "Some people think museums should be free to enter. Do you agree or disagree?", "Nowadays people are living longer. How does this affect society and individuals?", "Many people think governments should invest more in renewable energy sources. To what extent do you agree?", "Some believe that schools should teach financial management skills. Discuss both views and give your opinion.", "The use of artificial intelligence is becoming more widespread. What are the advantages and disadvantages?"];
+
+const vocab = [
+"global competence",
+"foster mutual understanding",
+"economic disparity",
+"sustainable development",
+"environmental degradation",
+"cultural empathy",
+"technological advancement",
+"critical media literacy",
+"academic performance",
+"social cohesion"
+];
+
+let currentIndex = 0;
+
+function loadTopic() {
+    document.getElementById("topic").innerText = topics[currentIndex];
+
+    let vocabHtml = "";
+    vocab.forEach(v => {
+        vocabHtml += `<span class="tag">${v}</span>`;
+    });
+    document.getElementById("vocab").innerHTML = vocabHtml;
+
+    updateStreak();
+}
+
+function nextTopic() {
+    currentIndex = Math.floor(Math.random() * topics.length);
+    loadTopic();
+}
+
+function analyzeEssay() {
+    const text = document.getElementById("essay").value;
+    const feedback = document.getElementById("feedback");
+
+    let band = 5.5;
+
+    if(text.length > 80) band = 6.5;
+    if(text.includes("therefore") || text.includes("moreover")) band = 7.0;
+    if(text.includes("furthermore") || text.includes("consequently")) band = 7.5;
+    if(text.includes("albeit") || text.includes("nevertheless")) band = 8.0;
+
+    feedback.style.display = "block";
+
+    feedback.innerHTML = `
+        <div class="band">Band ${band}</div>
+        <br>
+        ✅ Strong academic tone detected.
+        <br><br>
+        ⭐ Suggested Band 8 Upgrade:
+        <br>
+        "This phenomenon has become increasingly prevalent in contemporary society, thereby generating both positive and negative implications for individuals and communities alike."
+        <br><br>
+        📖 Improvement Tips:
+        <br>
+        • Use more complex sentence structures
+        <br>
+        • Replace simple verbs like "help" with "facilitate" or "enhance"
+        <br>
+        • Add logical connectors such as "therefore" and "consequently"
+    `;
+
+    saveHistory(text, band);
+}
+
+function updateStreak() {
+    let streak = localStorage.getItem("ielts_streak");
+
+    if(!streak) {
+        streak = 1;
+        localStorage.setItem("ielts_streak", streak);
+    }
+
+    document.getElementById("streak").innerHTML = "🔥 Current Streak: " + streak + " days";
+}
+
+function saveHistory(text, band) {
+    let history = JSON.parse(localStorage.getItem("ielts_history") || "[]");
+
+    history.unshift({
+        text:text,
+        band:band
+    });
+
+    history = history.slice(0,5);
+
+    localStorage.setItem("ielts_history", JSON.stringify(history));
+
+    renderHistory();
+}
+
+function renderHistory() {
+    let history = JSON.parse(localStorage.getItem("ielts_history") || "[]");
+
+    let html = "<h3>Recent Practice</h3>";
+
+    history.forEach(item => {
+        html += `
+        <div style="background:#0f172a;padding:12px;border-radius:12px;margin-top:10px;">
+        <strong>Band ${item.band}</strong><br>
+        ${item.text}
+        </div>
+        `;
+    });
+
+    document.getElementById("history").innerHTML = html;
+}
+
+loadTopic();
+renderHistory();
+</script>
+</body>
+</html>
