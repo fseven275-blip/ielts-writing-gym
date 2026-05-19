@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雅思写作精练馆 | 官方标准·高分素材库</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Noto Sans', sans-serif;
+            background: #f0f4f8;
+            color: #1e2a3e;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* header */
+        .hero {
+            background: linear-gradient(135deg, #0b2b3b, #1a4a6f);
+            color: white;
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 12px 20px -10px rgba(0,0,0,0.2);
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 800px;
+        }
+        .badge {
+            background: #ffb347;
+            color: #1e2a3e;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        /* 卡片样式 */
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.6rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .card h2 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #f39c12;
+            padding-left: 1rem;
+            color: #0f2c3f;
+        }
+        .card h3 {
+            font-size: 1.2rem;
+            margin: 1rem 0 0.5rem 0;
+            color: #2c5a7a;
+        }
+        .card h4 {
+            font-size: 1rem;
+            margin: 0.8rem 0 0.3rem 0;
+            color: #c0392b;
+        }
+
+        /* 表格 */
+        .styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+        }
+        .styled-table th, .styled-table td {
+            border: 1px solid #ddd;
+            padding: 0.75rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .styled-table th {
+            background: #2c5a7a;
+            color: white;
+            font-weight: 700;
+        }
+        .styled-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .vocab-table {
+            background: #fef9e6;
+        }
+        .vocab-table th {
+            background: #e67e22;
+        }
+
+        .checklist {
+            list-style: none;
+            background: #eef2fa;
+            padding: 1rem 1.5rem;
+            border-radius: 1rem;
+        }
+        .checklist li {
+            margin: 0.7rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+        .checklist li:before {
+            content: "✓";
+            color: #2c7a4a;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .essay-box {
+            background: #f8f9fc;
+            border-left: 4px solid #2c5a7a;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 12px;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 0 0.2rem;
+            border-radius: 4px;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .topic-card {
+            background: #f0f7ff;
+            padding: 1rem;
+            border-radius: 12px;
+            border: 1px solid #cde4f5;
+        }
+        .topic-card h4 {
+            color: #2c5a7a;
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #4a627a;
+            padding: 1rem;
+            border-top: 1px solid #cbd5e0;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 1.8rem; }
+            .topic-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="badge">📚 基于雅思官方标准 · 收录全网高分素材</div>
+        <h1>✍️ 雅思写作精练馆</h1>
+        <p>评分标准解读 · 5大题型全攻略 · Band 7-9范文库 · 话题核心素材 · 词汇升级 · 语法诊所</p>
+        <p style="font-size: 0.9rem; margin-top: 0.5rem;">素材来源：IELTS官方、IELTS-Blog、新航道、IELTS Buddy、Cambridge Dictionary</p>
+    </div>
+
+    <!-- ==================== 1. 评分标准速查 ==================== -->
+    <div class="card">
+        <h2>📊 雅思写作评分标准（官方版）</h2>
+        <p>你的作文将从以下四个维度被评分，Band 7+ 的要求如下：</p>
+        <table class="styled-table">
+            <thead>
+                <tr><th>评分维度</th><th>Band 7+ 核心要求</th><th>常见失分点</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>任务回应 (TR)</strong></td><td>完整回应所有问题，立场清晰，观点充分展开</td><td>偏题、观点未展开、立场模糊</td></tr>
+                <tr><td><strong>连贯与衔接 (CC)</strong></td><td>逻辑清晰，段落合理，灵活使用指代和连接词</td><td>段落混乱、连接词生硬、重复名词</td></tr>
+                <tr><td><strong>词汇资源 (LR)</strong></td><td>词汇丰富，使用不常见/地道表达，搭配正确</td><td>词汇重复、口语化严重、搭配错误</td></tr>
+                <tr><td><strong>语法准确度 (GRA)</strong></td><td>多种复杂结构，多数句子无错，标点正确</td><td>简单句堆砌、语法错误频繁、标点混乱</td></tr>
+            </tbody>
+        </table>
+        <div class="essay-box">
+            <strong>💡 自查一句话：</strong> 写完作文后，问自己——我是否用了3个以上高级词汇？是否有至少3个复合句？段落之间是否用了指代（this/these/such）？
+        </div>
+    </div>
+
+    <!-- ==================== 2. 5大题型全攻略 ==================== -->
+    <div class="card">
+        <h2>🎯 雅思Task 2 五大题型（官方分类）</h2>
+        <div class="topic-grid">
+            <div class="topic-card">
+                <h4>1. Agree/Disagree</h4>
+                <p><strong>结构：</strong> 首段立场 → 主体2-3段论证 → 结尾重申</p>
+                <p><strong>常用短语：</strong> I contend that... / It is argued that... / This essay disagrees with...</p>
+            </div>
+            <div class="topic-card">
+                <h4>2. Discuss Both Views</h4>
+                <p><strong>结构：</strong> 首段介绍 → 一段讨论一方观点 → 一段讨论另一方 → 结尾给出自己看法</p>
+                <p><strong>常用短语：</strong> On the one hand... / Proponents of... argue that... / Opponents, however, believe...</p>
+            </div>
+            <div class="topic-card">
+                <h4>3. Problem/Solution</h4>
+                <p><strong>结构：</strong> 首段提出 → 一段分析原因/问题 → 一段提出解决方案 → 结尾总结</p>
+                <p><strong>常用短语：</strong> This stems from... / A viable solution would be... / To tackle this issue...</p>
+            </div>
+            <div class="topic-card">
+                <h4>4. Advantages/Disadvantages</h4>
+                <p><strong>结构：</strong> 首段介绍 → 优点段 → 缺点段 → 结尾平衡评价</p>
+                <p><strong>常用短语：</strong> The primary benefit is... / However, a notable drawback is... / On balance...</p>
+            </div>
+            <div class="topic-card">
+                <h4>5. Two-part Question</h4>
+                <p><strong>结构：</strong> 首段 → 直接回答第一个问题 → 直接回答第二个问题 → 结尾</p>
+                <p><strong>常用短语：</strong> This is because... / The primary reason is... / Consequently...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 3. 高分范文库 ==================== -->
+    <div class="card">
+        <h2>🏆 高分范文库（Band 7-9）</h2>
+        
+        <h3>范文1：政府应停止军费开支？（Agree/Disagree）</h3>
+        <div class="essay-box">
+            <p><strong>题目：</strong> Some people think governments should spend less money on military and more on social welfare. To what extent do you agree or disagree?</p>
+            <p><strong>Band 9 片段：</strong> <span class="highlight">While national defence remains a fundamental obligation of any sovereign state</span>, I contend that a reallocation of budget towards social welfare would yield more tangible benefits for the majority of citizens. <span class="highlight">This is not to say military spending should be eliminated entirely</span>; rather, a more balanced approach is warranted.</p>
+            <p><strong>💎 亮点词汇：</strong> fundamental obligation · sovereign state · reallocation · tangible benefits · warranted</p>
+        </div>
+
+        <h3>范文2：乡村青年进城（原因+利弊）</h3>
+        <div class="essay-box">
+            <p><strong>题目：</strong> In many countries, young people from rural areas are moving to cities. Why is this? Do the advantages outweigh the disadvantages?</p>
+            <p><strong>Band 8 片段：</strong> <span class="highlight">This phenomenon can be attributed to a confluence of factors</span>, chief among which are limited educational and employment opportunities in rural regions. <span class="highlight">While the migration undoubtedly alleviates poverty for many individuals</span>, it simultaneously exacerbates urban overcrowding and strains public services.</p>
+            <p><strong>💎 亮点词汇：</strong> attributed to · confluence of factors · alleviates poverty · exacerbates · strains public services</p>
+        </div>
+
+        <h3>范文3：历史遗迹是否应关闭（双边讨论）</h3>
+        <div class="essay-box">
+            <p><strong>题目：</strong> Some people believe that historic buildings should be preserved, while others think they should be replaced with modern structures. Discuss both views and give your opinion.</p>
+            <p><strong>Band 8 片段：</strong> <span class="highlight">On the one hand, proponents of preservation argue that historic edifices serve as tangible links to our cultural heritage</span>, fostering a sense of identity and continuity. <span class="highlight">On the other hand, advocates for modernization contend that aging structures are often inefficient and costly to maintain</span>, and that replacing them could stimulate economic growth.</p>
+            <p><strong>💎 亮点词汇：</strong> edifices · tangible links · fostering · continuity · advocates · stimulate economic growth</p>
+        </div>
+    </div>
+
+    <!-- ==================== 4. 词汇升级表 ==================== -->
+    <div class="card">
+        <h2>📖 词汇升级表（Band 5 → Band 7-8）</h2>
+        <table class="styled-table vocab-table">
+            <thead><tr><th>Band 5-6（基础词）</th><th>Band 7-8（精确学术词）</th><th>例句</th></tr></thead>
+            <tbody>
+                <tr><td>important</td><td>crucial / paramount / of great significance</td><td>Education plays a paramount role in societal development.</td></tr>
+                <tr><td>good / positive</td><td>beneficial / advantageous / favourable</td><td>Remote work is highly advantageous for introverted employees.</td></tr>
+                <tr><td>bad / negative</td><td>detrimental / harmful / adverse</td><td>Excessive screen time has adverse effects on children's eyesight.</td></tr>
+                <tr><td>people</td><td>individuals / the general public / citizens / society</td><td>Many individuals are unaware of their carbon footprint.</td></tr>
+                <tr><td>show（图表）</td><td>illustrate / demonstrate / indicate / reveal</td><td>The graph illustrates a dramatic surge in online sales.</td></tr>
+                <tr><td>many</td><td>a multitude of / a plethora of / numerous</td><td>A plethora of studies have confirmed this trend.</td></tr>
+                <tr><td>big increase</td><td>a dramatic surge / a substantial rise / exponential growth</td><td>The city witnessed exponential growth in population.</td></tr>
+                <tr><td>I think</td><td>It is widely believed that / I contend that / From my perspective</td><td>I contend that governments must intervene urgently.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ==================== 5. 话题核心素材库 ==================== -->
+    <div class="card">
+        <h2>📚 6大高频话题素材库</h2>
+        <div class="topic-grid">
+            <div class="topic-card">
+                <h4>🌍 环境类</h4>
+                <p><strong>核心概念：</strong> carbon footprint, renewable energy, sustainable development, climate change mitigation</p>
+                <p><strong>案例：</strong> 北欧国家计划2030年实现100%可再生能源供电。</p>
+                <p><strong>衔接：</strong> From an environmental standpoint / The ecological ramifications are profound</p>
+            </div>
+            <div class="topic-card">
+                <h4>🎓 教育类</h4>
+                <p><strong>核心概念：</strong> blended learning, critical thinking, curriculum reform, lifelong learning</p>
+                <p><strong>案例：</strong> 芬兰取消学科划分，采用现象式教学，PISA排名持续领先。</p>
+                <p><strong>衔接：</strong> From an educational perspective / Regarding students' academic performance</p>
+            </div>
+            <div class="topic-card">
+                <h4>💻 科技类</h4>
+                <p><strong>核心概念：</strong> artificial intelligence, digital divide, automation, data privacy</p>
+                <p><strong>案例：</strong> 短视频平台（如TikTok）改变信息传播方式，用户日均浏览超2小时。</p>
+                <p><strong>衔接：</strong> In the digital era / The advent of technology has revolutionized</p>
+            </div>
+            <div class="topic-card">
+                <h4>🏛️ 政府类</h4>
+                <p><strong>核心概念：</strong> public expenditure, infrastructure, taxation, welfare system</p>
+                <p><strong>案例：</strong> 新加坡政府通过公积金制度解决住房问题，拥房率超90%。</p>
+                <p><strong>衔接：</strong> From a governmental perspective / Policy-makers should prioritize</p>
+            </div>
+            <div class="topic-card">
+                <h4>👥 社会类</h4>
+                <p><strong>核心概念：</strong> urbanization, aging population, income inequality, work-life balance</p>
+                <p><strong>案例：</strong> 北欧“弹性工作制”使员工效率提升15%，减少职业倦怠。</p>
+                <p><strong>衔接：</strong> In contemporary society / A pressing social issue is</p>
+            </div>
+            <div class="topic-card">
+                <h4>🎨 文化类</h4>
+                <p><strong>核心概念：</strong> cultural heritage, globalization, identity, diversity</p>
+                <p><strong>案例：</strong> 日本和食文化被列入联合国非物质文化遗产后，旅游业增长20%。</p>
+                <p><strong>衔接：</strong> Culturally speaking / The preservation of traditions is vital</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 6. 逻辑衔接短语库 ==================== -->
+    <div class="card">
+        <h2>🔗 逻辑衔接短语库（Band 7+）</h2>
+        <table class="styled-table">
+            <thead><tr><th>功能</th><th>Band 5-6</th><th>Band 7-8 高级衔接</th></tr></thead>
+            <tbody>
+                <tr><td>添加观点</td><td>and, also</td><td>Moreover, Furthermore, In addition, <strong>Not only ... but also</strong></td></tr>
+                <tr><td>对比/让步</td><td>but, however</td><td>Conversely, On the contrary, <strong>Nevertheless / Nonetheless</strong>, Despite this</td></tr>
+                <tr><td>因果</td><td>so, because</td><td>Consequently, As a result, <strong>This implies that</strong>, Accordingly, Thus</td></tr>
+                <tr><td>举例</td><td>like, for example</td><td>For instance, To illustrate, <strong>A case in point is that</strong></td></tr>
+                <tr><td>强调</td><td>very, really</td><td>Undoubtedly, Indeed, <strong>It is evident that</strong>, Particularly</td></tr>
+                <tr><td>总结</td><td>in short</td><td>In conclusion, To recapitulate, <strong>In light of the above</strong></td></tr>
+            </tbody>
+        </table>
+        <div class="essay-box">
+            <strong>📌 指代技巧（避免重复）：</strong> 不要反复写同一个名词。用 this issue, these factors, such a phenomenon, the latter approach 等替代。
+        </div>
+    </div>
+
+    <!-- ==================== 7. 语法诊所 ==================== -->
+    <div class="card">
+        <h2>🏥 语法诊所（常见错误修正）</h2>
+        <ul class="checklist" style="background: #fff5e6;">
+            <li><strong>❌ There is many reasons...</strong> → ✅ <strong>There are many reasons...</strong>（主谓一致）</li>
+            <li><strong>❌ The graph show...</strong> → ✅ <strong>The graph shows...</strong>（第三人称单数）</li>
+            <li><strong>❌ People who they live in cities...</strong> → ✅ <strong>People who live in cities...</strong>（避免重复主语）</li>
+            <li><strong>❌ Although it is raining, but he goes out.</strong> → ✅ <strong>Although it is raining, he goes out.</strong>（although/but 不连用）</li>
+            <li><strong>❌ More and more people...</strong> → ✅ <strong>A growing number of individuals...</strong>（升级表达）</li>
+        </ul>
+        <h3>✨ 高分复杂结构示例：</h3>
+        <div class="essay-box">
+            <p><strong>倒装条件句：</strong> <span class="highlight">Were the government to invest more in renewable energy</span>, the environmental impact would be significant.</p>
+            <p><strong>名词性从句：</strong> <span class="highlight">What is truly essential is that</span> individuals adopt sustainable habits.</p>
+            <p><strong>非限制性定语从句：</strong> Urbanisation, <span class="highlight">which has accelerated rapidly in recent decades</span>, poses unprecedented challenges to infrastructure.</p>
+        </div>
+    </div>
+
+    <!-- ==================== 8. 写作自查清单 ==================== -->
+    <div class="card">
+        <h2>✅ 写作自查清单（每篇必查）</h2>
+        <ul class="checklist">
+            <li><strong>任务回应：</strong> 我是否完整回答了题目所有部分？立场是否清晰？</li>
+            <li><strong>连贯与衔接：</strong> 每段是否有明确主旨？是否使用了指代和逻辑连接词？</li>
+            <li><strong>词汇资源：</strong> 是否有3-5个“不常用/地道”表达？是否避免重复同一个词？</li>
+            <li><strong>语法范围：</strong> 是否有至少3句复合句？标点是否正确？</li>
+            <li><strong>整体：</strong> 快速朗读一次，是否通顺？拼写（accommodation, government）是否正确？</li>
+        </ul>
+    </div>
+
+    <!-- ==================== 9. 推荐资源链接 ==================== -->
+    <div class="card">
+        <h2>🔗 更多学习资源（官方/高分网站）</h2>
+        <div class="topic-grid">
+            <div class="topic-card">
+                <h4>📘 雅思官方</h4>
+                <p><a href="https://takeielts.britishcouncil.org/" target="_blank">British Council IELTS</a><br>最权威的题型指南和备考建议</p>
+            </div>
+            <div class="topic-card">
+                <h4>🏆 Band 9范文库</h4>
+                <p><a href="https://www.ielts-blog.com/category/ielts-writing-samples/ielts-essays-band-9/" target="_blank">IELTS-Blog</a><br>大量真实考题+高分范文</p>
+            </div>
+            <div class="topic-card">
+                <h4>🎯 最新真题范文</h4>
+                <p><a href="https://www.xhd.cn/ielts/xiezuo/" target="_blank">新航道雅思写作</a><br>2025-2026考场真题+词汇表</p>
+            </div>
+            <div class="topic-card">
+                <h4>📚 素材与工具</h4>
+                <p><a href="http://www.ieltsbuddy.com/" target="_blank">IELTS Buddy</a> · <a href="https://dictionary.cambridge.org/" target="_blank">Cambridge Dictionary</a><br>练习+语法+词汇查询</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        🧠 素材整合自 IELTS 官方评分标准、IELTS-Blog、新航道、IELTS Buddy、Cambridge Dictionary<br>
+        持续更新中 · 祝你写作突破 Band 7+！
+    </footer>
+</div>
+</body>
+</html>
